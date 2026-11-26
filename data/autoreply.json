@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ar-greeting",
+    "keyword": "assalamualaikum",
+    "matchType": "contains",
+    "reply": "Waalaikumsalam *{name}*! Ada yang bisa *{botname}* bantu hari ini?\n\nKetik *.menu* untuk melihat daftar fitur atau *.info* untuk informasi bot.",
+    "scope": "all",
+    "cooldownSec": 15,
+    "enabled": true,
+    "hitCount": 24,
+    "lastTriggeredAt": "2026-11-26T10:15:00.000Z"
+  },
+  {
+    "id": "ar-hello",
+    "keyword": "halo bot",
+    "matchType": "contains",
+    "reply": "Halo *{name}*! Saya *{botname}* siap membantu.\n• Ketik *.menu* untuk daftar perintah\n• Ketik *.me* untuk cek profil & energy kamu\n• Developed by *{developer}*",
+    "scope": "all",
+    "cooldownSec": 10,
+    "enabled": true,
+    "hitCount": 18,
+    "lastTriggeredAt": "2026-11-26T11:02:00.000Z"
+  },
+  {
+    "id": "ar-dev",
+    "keyword": "^(siapa|info)\\s+(dev|developer|pembuat)$",
+    "matchType": "regex",
+    "reply": "Bot ini dikembangkan dan dioptimalkan oleh *{developer}*.\nKunjungi: https://{developer}",
+    "scope": "all",
+    "cooldownSec": 20,
+    "enabled": true,
+    "hitCount": 9,
+    "lastTriggeredAt": "2026-11-26T09:40:00.000Z"
+  },
+  {
+    "id": "ar-thanks",
+    "keyword": "makasih",
+    "matchType": "contains",
+    "reply": "Sama-sama *{name}*! Senang bisa membantu.",
+    "scope": "private",
+    "cooldownSec": 30,
+    "enabled": true,
+    "hitCount": 12,
+    "lastTriggeredAt": "2026-11-26T08:30:00.000Z"
+  },
+  {
+    "id": "ar-price",
+    "keyword": "sewa bot",
+    "matchType": "exact",
+    "reply": "Untuk informasi sewa bot atau custom integrasi WhatsApp, silakan hubungi developer resmi kami di *{developer}* atau ketik *.owner*.",
+    "scope": "all",
+    "cooldownSec": 60,
+    "enabled": true,
+    "hitCount": 5,
+    "lastTriggeredAt": "2026-11-25T19:12:00.000Z"
+  }
+]

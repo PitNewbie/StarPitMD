@@ -1,0 +1,26 @@
+{
+  "6281234567890@s.whatsapp.net": {
+    "id": "6281234567890@s.whatsapp.net",
+    "name": "Pit",
+    "energy": 999,
+    "limit": 25,
+    "maxLimit": 25,
+    "premium": true,
+    "role": "Owner",
+    "commandsUsed": 42,
+    "registeredAt": "2026-11-26T04:00:00.000Z",
+    "lastDaily": 0
+  },
+  "6289876543210@s.whatsapp.net": {
+    "id": "6289876543210@s.whatsapp.net",
+    "name": "Member Demo",
+    "energy": 120,
+    "limit": 20,
+    "maxLimit": 25,
+    "premium": false,
+    "role": "Member",
+    "commandsUsed": 14,
+    "registeredAt": "2026-11-26T05:10:00.000Z",
+    "lastDaily": 0
+  }
+}
