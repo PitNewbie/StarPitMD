@@ -1,0 +1,28 @@
+{
+  "botName": "StarpitBot MD",
+  "version": "2.4.0",
+  "prefix": ".",
+  "mode": "public",
+  "ownerName": "Starpit Dev",
+  "ownerNumber": "6285727658632",
+  "developer": "starpit.my.id",
+  "developerUrl": "https://starpit.my.id",
+  "supportEmail": "pitxmlpreset@gmail.com",
+  "packname": "StarpitBot MD · starpit.my.id",
+  "defaultEnergy": 100,
+  "dailyEnergy": 50,
+  "dailySaldo": 100000,
+  "autoRead": true,
+  "antiCall": true,
+  "autoReplyEnabled": true,
+  "performance": {
+    "cacheEnabled": true,
+    "cacheTtlSeconds": 300,
+    "rateLimitCooldownMs": 1500,
+    "maxConcurrentJobs": 6,
+    "mediaCompressionQuality": 80,
+    "pruneIntervalMinutes": 30,
+    "groupCacheTtlSeconds": 600
+  },
+  "disabledPlugins": []
+}
